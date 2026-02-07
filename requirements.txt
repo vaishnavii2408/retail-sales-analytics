@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+streamlit
+scikit-learn
+tensorflow
+pmdarima
+prophet
